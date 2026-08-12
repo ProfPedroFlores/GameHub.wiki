@@ -47,7 +47,7 @@ da aplicação.
 
 ## 📚 Documentação
 
-- [Visão Geral](02 - Visão-Geral)
+- [Visão Geral](🗒%EF%B8%8F-02-‐-Visão-Geral)
 - [Arquitetura](03 - Arquitetura)
 - [Aplicação Web](04 - Aplicação Web)
 - [Integração com API](05 - Integração-com-API)
