@@ -1,3 +1,5 @@
+# 🏗️ Arquitetura do Sistema
+
 No início ela irá conter apenas:
 
 Browser ──────► GameHub ──────► API externa ──────► MySQL
