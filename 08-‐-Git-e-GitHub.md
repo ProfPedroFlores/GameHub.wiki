@@ -1,4 +1,4 @@
-# Git e GitHub
+# 🔄  Git e GitHub
 
 ## Estratégia de versionamento
 
