@@ -1,4 +1,4 @@
-# Visão Geral
+# 🗒️ Visão Geral
 
 ## Contexto
 
