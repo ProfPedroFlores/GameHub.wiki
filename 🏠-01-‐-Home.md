@@ -47,14 +47,10 @@ da aplicação.
 
 ## 📚 Documentação
 
-- [Visão Geral](01---Visão-Geral)
-- [Arquitetura](02---Arquitetura)
-- [Ambiente de Desenvolvimento](03---Ambiente-de-Desenvolvimento)
-- [Integração com API](05---Integração-com-API)
-- [Banco de Dados](06---Banco-de-Dados)
-- [Git e GitHub](08---Git-e-GitHub)
-- [GitHub Actions](09---CI---GitHub-Actions)
-- [Docker](10---Docker)
-- [Docker Compose](11---Docker-Compose)
-- [Persistência e Volumes](12---Persistência-e-Volumes)
+- [Visão Geral](02 - Visão-Geral)
+- [Arquitetura](03 - Arquitetura)
+- [Aplicação Web](04 - Aplicação Web)
+- [Integração com API](05 - Integração-com-API)
+- [Banco de Dados](06 - Banco-de-Dados)
 - [Configurações e Secrets](07---Configurações-e-Secrets)
+- [Git e GitHub](08---Git-e-GitHub)
