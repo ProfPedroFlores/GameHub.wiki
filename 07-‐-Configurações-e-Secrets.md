@@ -1,4 +1,4 @@
-# Configurações e Secrets
+# 🔐  Configurações e Secrets
 
 O projeto não deve armazenar informações sensíveis diretamente
 no código-fonte ou no repositório.
