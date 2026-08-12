@@ -42,10 +42,10 @@ O projeto foi desenvolvido de maneira incremental, aplicando práticas e ferrame
 
 ## 📚 Documentação
 
-- [Visão Geral](🗒%EF%B8%8F-02-‐-Visão-Geral)
-- [Arquitetura](🏗%EF%B8%8F-03-‐-Arquitetura)
-- [Aplicação Web](🌐-04-‐-Aplicação-Web)
-- [Integração com API](🔌--05-‐-Integração-com-API)
-- [Banco de Dados](🗄%EF%B8%8F-06-‐-Banco-de-Dados)
-- [Configurações e Secrets](%F0%9F%94%90-07-‐-Configurações-e-Secrets)
-- [Git e GitHub](🔄-08-‐-Git-e-GitHub)
+- [Visão Geral](02-‐-Visão-Geral)
+- [Arquitetura](03-‐-Arquitetura)
+- [Aplicação Web](04-‐-Aplicação-Web)
+- [Integração com API](05-‐-Integração-com-API)
+- [Banco de Dados](06-‐-Banco-de-Dados)
+- [Configurações e Secrets](07-‐-Configurações-e-Secrets)
+- [Git e GitHub](08-‐-Git-e-GitHub)
