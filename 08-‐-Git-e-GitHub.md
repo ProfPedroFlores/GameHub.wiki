@@ -8,21 +8,21 @@ Cada funcionalidade significativa deverá gerar um commit.
 
 ## Convenção de commits
 
-feat:
+**feat**: nova funcionalidade
 
-fix:
+**fix**: correção de um problema/bug
 
-style:
+**style**: alterações visuais/CSS ou formatação sem mudar funcionalidade
 
-refactor:
+**refactor**: reorganização ou melhoria do código sem adicionar funcionalidade
 
-docs:
+**docs**: documentação, README ou Wiki
 
-chore:
+**chore**: configurações e tarefas gerais do projeto
 
-ci:
+**ci**: GitHub Actions e Integração Contínua
 
-build:
+**build**: docker, build ou alterações relacionadas ao empacotamento (imagens, containers, etc.)
 
 ## Principais commits (exemplos)
 
