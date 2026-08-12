@@ -1,4 +1,4 @@
-# Aplicação Web
+# 🌐 Aplicação Web
 
 ## Frontend
 
