@@ -9,8 +9,9 @@ CREATE DATABASE IF NOT EXISTS gamehub;
 
 USE gamehub;
 
-CREATE TABLE jogos (
+CREATE TABLE IF NOT EXISTS jogos (
     id INT AUTO_INCREMENT PRIMARY KEY,
+    thegamesdb_id INT NULL UNIQUE,
     nome VARCHAR(255) NOT NULL,
     genero VARCHAR(100),
     ano INT,
@@ -19,4 +20,11 @@ CREATE TABLE jogos (
     capa TEXT,
     avaliacao INT
 );
+```
+
+## Conceituando ambos IDs
+
+```text
+id                 → ID interno do GameHub
+thegamesdb_id      → ID externo da TheGamesDB
 ```
