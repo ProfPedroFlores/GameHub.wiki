@@ -28,3 +28,9 @@ CREATE TABLE IF NOT EXISTS jogos (
 id                 → ID interno do GameHub
 thegamesdb_id      → ID externo da TheGamesDB
 ```
+
+## Executar na IDE/PowerShell
+
+```bash
+npm install mysql2
+```
